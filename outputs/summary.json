@@ -1,0 +1,96 @@
+{
+  "data": "SEEDED SYNTHETIC monthly P&L (not a real company)",
+  "rows": 4800,
+  "variance_by_segment": [
+    {
+      "segment": "Enterprise",
+      "budget": 709564.0,
+      "actual": 683724.0,
+      "variance_pct": -3.64,
+      "op_margin_pct": 6.76
+    },
+    {
+      "segment": "Mid-Market",
+      "budget": 408941.0,
+      "actual": 393219.0,
+      "variance_pct": -3.84,
+      "op_margin_pct": 6.81
+    },
+    {
+      "segment": "Public Sector",
+      "budget": 338161.0,
+      "actual": 326376.0,
+      "variance_pct": -3.48,
+      "op_margin_pct": 7.07
+    },
+    {
+      "segment": "SMB",
+      "budget": 205225.0,
+      "actual": 196742.0,
+      "variance_pct": -4.13,
+      "op_margin_pct": 7.0
+    }
+  ],
+  "yearly": [
+    {
+      "yr": 2021,
+      "revenue": 271167.0,
+      "gross_margin_pct": 33.68,
+      "op_margin_pct": 6.69
+    },
+    {
+      "yr": 2022,
+      "revenue": 296562.0,
+      "gross_margin_pct": 33.72,
+      "op_margin_pct": 6.72
+    },
+    {
+      "yr": 2023,
+      "revenue": 322771.0,
+      "gross_margin_pct": 34.48,
+      "op_margin_pct": 7.53
+    },
+    {
+      "yr": 2024,
+      "revenue": 337395.0,
+      "gross_margin_pct": 32.86,
+      "op_margin_pct": 6.12
+    },
+    {
+      "yr": 2025,
+      "revenue": 372166.0,
+      "gross_margin_pct": 34.11,
+      "op_margin_pct": 7.2
+    }
+  ],
+  "discount_bands": [
+    {
+      "band": "<10%",
+      "rows_n": 908,
+      "op_margin_pct": 19.72
+    },
+    {
+      "band": "10-20%",
+      "rows_n": 1452,
+      "op_margin_pct": 14.11
+    },
+    {
+      "band": "20-30%",
+      "rows_n": 1186,
+      "op_margin_pct": 6.85
+    },
+    {
+      "band": "30%+",
+      "rows_n": 1254,
+      "op_margin_pct": -10.78
+    }
+  ],
+  "anomalies_flagged": [
+    {
+      "month": "2024-12-01",
+      "revenue": 18962.7,
+      "budget": 29002.6,
+      "z": -6.65
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+segment,budget,actual,variance_pct,op_margin_pct
+Enterprise,709564.0,683724.0,-3.64,6.76
+Mid-Market,408941.0,393219.0,-3.84,6.81
+Public Sector,338161.0,326376.0,-3.48,7.07
+SMB,205225.0,196742.0,-4.13,7.0
